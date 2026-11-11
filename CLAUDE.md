@@ -60,7 +60,9 @@ Consequences for any work here:
   **REVERSED by Peter, 2026-10-20: the assignment is a GROUND-UP REBUILD with NO Astro**, possibly under a
   new name (roleplay.info floated; availability unchecked). Coursework first; the finished coursework
   build then gets refined for commercial use and replaces the current site. The current Astro site stays
-  live, untouched, until then. **IP: SETTLED (Peter, 2026-11-11).** He asked the lecturer; IP only matters
+  live, untouched, until then. **Peter, 2026-11-11: "just leave the Astro site up"; nothing is done to it
+  until HE says he has something better (could be end of semester or end of year). Do not prompt.**
+  **IP: SETTLED (Peter, 2026-11-11).** He asked the lecturer; IP only matters
   for dissertations, not assignments. No written IP answer needed; do not raise it again.
   **Before any commercial reuse:** carry over the affiliate IDs, GA4 ID and the gtag lessons in
   Analytics.astro. **URL structure may or may not be preserved; it does not matter** (Peter, 2026-11-11):
