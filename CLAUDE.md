@@ -60,12 +60,12 @@ Consequences for any work here:
   **REVERSED by Peter, 2026-10-20: the assignment is a GROUND-UP REBUILD with NO Astro**, possibly under a
   new name (roleplay.info floated; availability unchecked). Coursework first; the finished coursework
   build then gets refined for commercial use and replaces the current site. The current Astro site stays
-  live, untouched, until then. Open with the lecturer before starting: the student IP policy, whether
-  basing it on an existing public site is allowed, whether UI/UX module work can feed in, and AI-use
-  rules. **Before any commercial reuse:** have the IP answer in writing, and carry over the affiliate IDs,
-  GA4 ID and the gtag lessons in Analytics.astro. **URL structure is NOT being preserved** (Peter,
-  2026-10-20: existing traffic too small to protect). **The final build must redirect old URLs that
-  would 404** (e.g. a `404.html` sending visitors home). The coursework is built on Peter's own MCAST
+  live, untouched, until then. **IP: SETTLED (Peter, 2026-11-11).** He asked the lecturer; IP only matters
+  for dissertations, not assignments. No written IP answer needed; do not raise it again.
+  **Before any commercial reuse:** carry over the affiliate IDs, GA4 ID and the gtag lessons in
+  Analytics.astro. **URL structure may or may not be preserved; it does not matter** (Peter, 2026-11-11):
+  traffic checked 2026-11-11 = 20 sessions / 20 users in 28 days. A `404.html` sending stray old links
+  home is still cheap insurance. The coursework is built on Peter's own MCAST
   GitHub account, which Claude never touches; learning git there is part of the course.
 - **Coursework outranks this site's commercial goals.** If the unit's requirements and the Amazon
   deadline pull in different directions, the unit wins.
